@@ -1,0 +1,758 @@
+{
+  "users": [
+    {
+      "username": "demo1",
+      "salt": "vYutugpe+jZAPc8z+ksL52oFYzsScHGf",
+      "passwordHash": "BlmQpPTCITxa4NBMO8eBPHjP+yFBvxZB4hUKLO0Mtr+2YmQTzeu2I1pDpuggIfDyedwQkNQZy+saQglqyjWyHg==",
+      "recoveryCodes": [
+        {
+          "salt": "GjKzP3yiJ4qBmIaJXuIT0A==",
+          "hash": "VLFMMKUnyPKwkWoQbibZZxUA7w4JwYGMpcWLUgTV5T0=",
+          "createdAt": "2026-05-24T04:51:35.111Z"
+        },
+        {
+          "salt": "llj8sr5yDMSD8Gi0bjQsUg==",
+          "hash": "6+OptAYqrpaDKvtpbqrp0ZQyBucStb2K2x2V91MvAPw=",
+          "createdAt": "2026-05-24T04:51:35.164Z"
+        },
+        {
+          "salt": "9CDXYRAuAz2MkYGACjgxaQ==",
+          "hash": "DhmL6Qbq0QOAKnwWUDphgAYT77Hdn/Rju1FoOrJHHVY=",
+          "createdAt": "2026-05-24T04:51:35.213Z"
+        },
+        {
+          "salt": "lTkmFQee26NEAldcVw+tPg==",
+          "hash": "tXyxEgtf23nBL6uB67KmM8VbUBskWDEy8vUwtn8NNOA=",
+          "createdAt": "2026-05-24T04:51:35.270Z"
+        },
+        {
+          "salt": "h62cJL6EbSt3Lhnv69+yqQ==",
+          "hash": "Aoojdq2ZqwoNExp73F6mDLx9id4bzGvI2iQ2OGklbxU=",
+          "createdAt": "2026-05-24T04:51:35.324Z"
+        }
+      ],
+      "profile": {
+        "displayName": "Demo Builder",
+        "minecraftName": "DemoBuilderSG",
+        "bio": "Survival builder testing Sugar Gliders voice calls.",
+        "favoriteMode": "Survival",
+        "favoriteBiome": "Cherry Grove",
+        "buildStyle": "Cozy bases",
+        "favoriteBlock": "Cherry Planks",
+        "favoriteMob": "Axolotl",
+        "timezone": "PT",
+        "playHours": "Afternoons",
+        "lookingToPlay": true,
+        "status": "online",
+        "activity": "Ready to host group calls",
+        "lastSeenAt": "2026-05-30T03:37:52.481Z",
+        "avatarColor": "#b5e7bf"
+      },
+      "createdAt": "2026-05-24T04:51:35.324Z",
+      "lastLoginAt": "2026-05-30T03:36:07.399Z"
+    },
+    {
+      "username": "demo2",
+      "salt": "0XkKpUuLi9q5CinrGAWiLo20x1W+SJUN",
+      "passwordHash": "ZyF2Z8M7Yzy5dkndp7/tybLecrWmwnUnV1m8/iA3rhCoF668wOLeSeaTsYvVbUnyS/absUFbtivCZjK4GepK3Q==",
+      "recoveryCodes": [
+        {
+          "salt": "MdULt9T2YyiH45DW8Jp9WQ==",
+          "hash": "zuoUBs0VuAxRc0Qj6oVYij+H29DAuhEsU/V/bQcE1CQ=",
+          "createdAt": "2026-05-24T04:51:35.450Z"
+        },
+        {
+          "salt": "uUO8CdCIxDdQoPRSJQ+I+Q==",
+          "hash": "2dNjgk8tANyquKjOijMNPYn/OFwL2ddmYyypKofmt5Y=",
+          "createdAt": "2026-05-24T04:51:35.506Z"
+        },
+        {
+          "salt": "36vcOahTjI/nrX8du/FoOw==",
+          "hash": "EVeODsBeSodfN1npwRGCI18KaojRHROlgTNijkDBxYQ=",
+          "createdAt": "2026-05-24T04:51:35.557Z"
+        },
+        {
+          "salt": "dfTWpVR/CzJwNVaxg792QQ==",
+          "hash": "EWBvYmWqno/ZEh45kNaR2wbXw6NoUI7bIAr1k/rtWY0=",
+          "createdAt": "2026-05-24T04:51:35.605Z"
+        },
+        {
+          "salt": "cQgLerM4op8tx74NqtBPKw==",
+          "hash": "zfSU4MF/QronA55C0ScD1umg3DaaVuQyIPOwP7B78Mw=",
+          "createdAt": "2026-05-24T04:51:35.659Z"
+        }
+      ],
+      "profile": {
+        "displayName": "Demo Miner",
+        "minecraftName": "DemoMinerSG",
+        "bio": "Miner and redstone helper for demo voice chats.",
+        "favoriteMode": "Redstone",
+        "favoriteBiome": "Dripstone Caves",
+        "buildStyle": "Mine shafts",
+        "favoriteBlock": "Deepslate",
+        "favoriteMob": "Allay",
+        "timezone": "PT",
+        "playHours": "Evenings",
+        "lookingToPlay": true,
+        "status": "party",
+        "activity": "Ready to join group calls",
+        "lastSeenAt": "2026-05-30T03:36:07.624Z",
+        "avatarColor": "#8fd2ff"
+      },
+      "createdAt": "2026-05-24T04:51:35.659Z",
+      "lastLoginAt": "2026-05-30T03:36:07.557Z"
+    },
+    {
+      "username": "j",
+      "salt": "/MsxH/9NifiP0fLivSpzX0zD3DZIImJI",
+      "passwordHash": "xX9kgDkJntJksrEIdDgoveSDY4aP5lzqedEiKRL8N1m1PrFnzXZV8jeHEpa+plJxVi/g7qJRLVWPjaphEMqOIA==",
+      "recoveryCodes": [
+        {
+          "salt": "Gtf2P0bSa4bnDEhD5p9zKw==",
+          "hash": "ZxZMtrefMRylS+69bR0MMQB0GTq21ul770dfMAK3NwE=",
+          "createdAt": "2026-05-30T15:18:48.330Z"
+        },
+        {
+          "salt": "/URGYEwuj5GuRYtC7joM8w==",
+          "hash": "U/4oR0v2+z+mdw6GV92iqy91xJ2+52do6VZFziedUo8=",
+          "createdAt": "2026-05-30T15:18:48.429Z"
+        },
+        {
+          "salt": "f/flyooBiaaQdXE6Zw1nxA==",
+          "hash": "jYaAaKGkXVrMJFMTt0Ha1ZhAGk+3XDx8zsXWGffwTJg=",
+          "createdAt": "2026-05-30T15:18:48.514Z"
+        },
+        {
+          "salt": "XNugG3MfuyoIOEjKdojQew==",
+          "hash": "XnknTgl/VjGiY667TJaOUy+7RldWvx0fRUKeNWeVaP8=",
+          "createdAt": "2026-05-30T15:18:48.597Z"
+        },
+        {
+          "salt": "LSt1JEkMY4nbfGkqExhJ5A==",
+          "hash": "/LhHiQ33lZezh4SS5fkq5GimNuavlmyKk79Qm01pi8o=",
+          "createdAt": "2026-05-30T15:18:48.676Z"
+        }
+      ],
+      "profile": {
+        "displayName": "j",
+        "minecraftName": "",
+        "bio": "",
+        "favoriteMode": "Survival",
+        "favoriteBiome": "Plains",
+        "buildStyle": "Starter bases",
+        "favoriteBlock": "Grass Block",
+        "favoriteMob": "Axolotl",
+        "timezone": "",
+        "playHours": "",
+        "lookingToPlay": false,
+        "status": "online",
+        "activity": "",
+        "lastSeenAt": "2026-05-30T15:19:18.797Z",
+        "avatarColor": "#d4b5ff"
+      },
+      "createdAt": "2026-05-30T15:18:48.676Z",
+      "lastLoginAt": "2026-05-30T15:18:48.676Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "d4ced4c8-0bff-4f5f-8152-5e351dc78293",
+      "from": "demo1",
+      "to": "demo2",
+      "body": "Voice call demo ready. Try the phone button!",
+      "createdAt": "2026-05-24T04:51:35.725Z"
+    }
+  ],
+  "friendRequests": [
+    {
+      "id": "fb020f29-c921-4429-a0bb-a7a703af7702",
+      "from": "demo1",
+      "to": "demo2",
+      "status": "accepted",
+      "createdAt": "2026-05-24T04:51:35.717Z",
+      "respondedAt": "2026-05-24T04:51:35.721Z"
+    }
+  ],
+  "blocks": [],
+  "reports": [],
+  "parties": [
+    {
+      "id": "cae14557-a18f-48c9-bf53-b7512c036177",
+      "owner": "demo1",
+      "name": "Demo Group Call",
+      "mode": "Survival",
+      "serverCardId": "",
+      "status": "open",
+      "maxPlayers": 4,
+      "note": "Use this party to demo group voice calls between the two sample accounts.",
+      "members": [
+        {
+          "username": "demo1",
+          "role": "owner",
+          "joinedAt": "2026-05-30T03:36:07.585Z"
+        },
+        {
+          "username": "demo2",
+          "role": "member",
+          "joinedAt": "2026-05-30T03:36:07.624Z"
+        }
+      ],
+      "createdAt": "2026-05-30T03:36:07.585Z",
+      "updatedAt": "2026-05-30T03:36:07.624Z"
+    }
+  ],
+  "serverCards": [
+    {
+      "id": "b5d9fe6f-0d9f-4458-87fd-bfaec61a84ff",
+      "owner": "demo1",
+      "createdAt": "2026-05-24T04:51:35.728Z",
+      "name": "Demo SMP",
+      "address": "demo.sugargliders.local",
+      "version": "1.21.x",
+      "description": "Demo server card for testing the party board.",
+      "gameMode": "Survival",
+      "status": "planning",
+      "visibility": "friends",
+      "tags": [
+        "SMP",
+        "demo",
+        "voice"
+      ],
+      "updatedAt": "2026-05-24T04:51:35.728Z"
+    }
+  ],
+  "calls": [
+    {
+      "id": "ca7b39a6-5ef9-4612-bc13-6c26fbf61c27",
+      "caller": "demo1",
+      "callee": "demo2",
+      "status": "ended",
+      "createdAt": "2026-05-24T05:00:57.609Z",
+      "updatedAt": "2026-05-24T05:01:30.788Z",
+      "endedAt": "2026-05-24T05:01:30.788Z",
+      "kind": "direct",
+      "participants": [
+        "demo1",
+        "demo2"
+      ],
+      "accepted": [
+        "demo1"
+      ],
+      "declined": [],
+      "left": []
+    },
+    {
+      "id": "c048c2ab-1511-44d2-814b-d3e065faba7c",
+      "caller": "demo1",
+      "callee": "demo2",
+      "status": "ended",
+      "createdAt": "2026-05-24T18:57:21.538Z",
+      "updatedAt": "2026-05-24T18:59:15.153Z",
+      "endedAt": "2026-05-24T18:59:15.153Z",
+      "kind": "direct",
+      "participants": [
+        "demo1",
+        "demo2"
+      ],
+      "accepted": [
+        "demo1"
+      ],
+      "declined": [],
+      "left": []
+    },
+    {
+      "id": "0a4cd31c-c993-48fa-b8f5-891e7bfc25ee",
+      "caller": "demo2",
+      "callee": "demo1",
+      "status": "ended",
+      "createdAt": "2026-05-24T19:07:46.371Z",
+      "updatedAt": "2026-05-24T19:08:12.752Z",
+      "endedAt": "2026-05-24T19:08:12.752Z",
+      "kind": "direct",
+      "participants": [
+        "demo2",
+        "demo1"
+      ],
+      "accepted": [
+        "demo2"
+      ],
+      "declined": [],
+      "left": []
+    },
+    {
+      "id": "2966e620-1de2-41b0-a0a7-6bfcc18a9b0a",
+      "caller": "demo1",
+      "callee": "demo2",
+      "status": "declined",
+      "createdAt": "2026-05-24T19:08:16.913Z",
+      "updatedAt": "2026-05-24T19:08:23.476Z",
+      "endedAt": "2026-05-24T19:08:23.476Z",
+      "kind": "direct",
+      "participants": [
+        "demo1",
+        "demo2"
+      ],
+      "accepted": [
+        "demo1"
+      ],
+      "declined": [],
+      "left": []
+    }
+  ],
+  "callSignals": [
+    {
+      "id": "99870cbc-ed37-4c19-9099-9b12a37de8b7",
+      "callId": "ca7b39a6-5ef9-4612-bc13-6c26fbf61c27",
+      "from": "demo1",
+      "type": "offer",
+      "payload": {
+        "sdp": "v=0\r\no=- 8317003701280749824 2 IN IP4 127.0.0.1\r\ns=-\r\nt=0 0\r\na=group:BUNDLE 0\r\na=extmap-allow-mixed\r\na=msid-semantic: WMS 250f89cd-1dc2-4eab-b4ee-ecd062f73329\r\nm=audio 9 UDP/TLS/RTP/SAVPF 111 63 9 0 8 13 110 126\r\nc=IN IP4 0.0.0.0\r\na=rtcp:9 IN IP4 0.0.0.0\r\na=ice-ufrag:rcu0\r\na=ice-pwd:RHujHTzokt3pCSbKz7qdG1hU\r\na=ice-options:trickle\r\na=fingerprint:sha-256 F8:EA:A5:8A:5B:AE:D4:BE:76:5E:CC:EB:A5:EE:BE:30:53:86:F5:35:D1:DC:4C:28:E8:53:1E:CE:B1:9B:C1:0B\r\na=setup:actpass\r\na=mid:0\r\na=extmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na=extmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na=extmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na=extmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na=sendrecv\r\na=msid:250f89cd-1dc2-4eab-b4ee-ecd062f73329 816a6f61-35c9-478e-8aed-64e78da9a448\r\na=rtcp-mux\r\na=rtcp-rsize\r\na=rtpmap:111 opus/48000/2\r\na=rtcp-fb:111 transport-cc\r\na=fmtp:111 minptime=10;useinbandfec=1\r\na=rtpmap:63 red/48000/2\r\na=fmtp:63 111/111\r\na=rtpmap:9 G722/8000\r\na=rtpmap:0 PCMU/8000\r\na=rtpmap:8 PCMA/8000\r\na=rtpmap:13 CN/8000\r\na=rtpmap:110 telephone-event/48000\r\na=rtpmap:126 telephone-event/8000\r\na=ssrc:640259548 cname:e6uIWRUfhwUbV3gg\r\na=ssrc:640259548 msid:250f89cd-1dc2-4eab-b4ee-ecd062f73329 816a6f61-35c9-478e-8aed-64e78da9a448\r\n",
+        "type": "offer"
+      },
+      "createdAt": "2026-05-24T05:00:59.511Z"
+    },
+    {
+      "id": "d2503dbc-c909-4b47-b3a3-d620cc5e888c",
+      "callId": "ca7b39a6-5ef9-4612-bc13-6c26fbf61c27",
+      "from": "demo1",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:2346214423 1 udp 2122260223 192.168.176.89 52941 typ host generation 0 ufrag rcu0 network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "rcu0"
+      },
+      "createdAt": "2026-05-24T05:00:59.514Z"
+    },
+    {
+      "id": "582a7834-cbfa-44c0-a5da-6ff2dda7c51b",
+      "callId": "ca7b39a6-5ef9-4612-bc13-6c26fbf61c27",
+      "from": "demo1",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:1242968925 1 udp 1686052607 76.82.192.31 52941 typ srflx raddr 192.168.176.89 rport 52941 generation 0 ufrag rcu0 network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "rcu0"
+      },
+      "createdAt": "2026-05-24T05:00:59.548Z"
+    },
+    {
+      "id": "f27b1b9c-0c37-47f5-aa8a-f7aed71ae494",
+      "callId": "ca7b39a6-5ef9-4612-bc13-6c26fbf61c27",
+      "from": "demo1",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:4111959695 1 tcp 1518280447 192.168.176.89 9 typ host tcptype active generation 0 ufrag rcu0 network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "rcu0"
+      },
+      "createdAt": "2026-05-24T05:00:59.639Z"
+    },
+    {
+      "id": "29d4921d-0914-49d8-bcca-df7a04308a87",
+      "callId": "c048c2ab-1511-44d2-814b-d3e065faba7c",
+      "from": "demo1",
+      "type": "offer",
+      "payload": {
+        "sdp": "v=0\r\no=- 4675408116068974796 2 IN IP4 127.0.0.1\r\ns=-\r\nt=0 0\r\na=group:BUNDLE 0\r\na=extmap-allow-mixed\r\na=msid-semantic: WMS 53b6c279-cfab-4185-a490-dd3eae4e7a79\r\nm=audio 9 UDP/TLS/RTP/SAVPF 111 63 9 0 8 13 110 126\r\nc=IN IP4 0.0.0.0\r\na=rtcp:9 IN IP4 0.0.0.0\r\na=ice-ufrag:ZBsX\r\na=ice-pwd:/d2iJ9Sl3M3cNFY+STdmw2p6\r\na=ice-options:trickle\r\na=fingerprint:sha-256 AC:0E:B7:A5:0E:6E:F8:76:77:B3:C0:3C:24:6E:AF:94:EA:B6:9A:71:BF:00:EE:D2:C0:5C:87:E0:FE:55:C6:66\r\na=setup:actpass\r\na=mid:0\r\na=extmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na=extmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na=extmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na=extmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na=sendrecv\r\na=msid:53b6c279-cfab-4185-a490-dd3eae4e7a79 f407ef2a-202a-4f55-ae36-7ee3ffed21a0\r\na=rtcp-mux\r\na=rtcp-rsize\r\na=rtpmap:111 opus/48000/2\r\na=rtcp-fb:111 transport-cc\r\na=fmtp:111 minptime=10;useinbandfec=1\r\na=rtpmap:63 red/48000/2\r\na=fmtp:63 111/111\r\na=rtpmap:9 G722/8000\r\na=rtpmap:0 PCMU/8000\r\na=rtpmap:8 PCMA/8000\r\na=rtpmap:13 CN/8000\r\na=rtpmap:110 telephone-event/48000\r\na=rtpmap:126 telephone-event/8000\r\na=ssrc:1792123933 cname:/Oyxq+NBl7cqOH70\r\na=ssrc:1792123933 msid:53b6c279-cfab-4185-a490-dd3eae4e7a79 f407ef2a-202a-4f55-ae36-7ee3ffed21a0\r\n",
+        "type": "offer"
+      },
+      "createdAt": "2026-05-24T18:57:23.712Z"
+    },
+    {
+      "id": "0df2236b-2e1d-4fa9-b59c-afcce68247e5",
+      "callId": "c048c2ab-1511-44d2-814b-d3e065faba7c",
+      "from": "demo1",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:2967902699 1 udp 2122129151 172.20.10.4 53104 typ host generation 0 ufrag ZBsX network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "ZBsX"
+      },
+      "createdAt": "2026-05-24T18:57:23.731Z"
+    },
+    {
+      "id": "0e369f6e-ad38-403f-86bd-5c4a60c91549",
+      "callId": "c048c2ab-1511-44d2-814b-d3e065faba7c",
+      "from": "demo1",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:596178205 1 udp 2122262783 2607:fb91:1bc1:b85:8808:8ab2:1509:1083 53105 typ host generation 0 ufrag ZBsX network-id 2 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "ZBsX"
+      },
+      "createdAt": "2026-05-24T18:57:23.756Z"
+    },
+    {
+      "id": "00c20697-4950-4f0a-9ce2-971f619c4414",
+      "callId": "c048c2ab-1511-44d2-814b-d3e065faba7c",
+      "from": "demo1",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:110771180 1 udp 2122197247 2607:fb91:1bc1:b85:5fee:d6f7:bb0:68f3 53106 typ host generation 0 ufrag ZBsX network-id 3 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "ZBsX"
+      },
+      "createdAt": "2026-05-24T18:57:23.763Z"
+    },
+    {
+      "id": "5e1d9882-68b2-4501-95c4-76bdb59dc517",
+      "callId": "c048c2ab-1511-44d2-814b-d3e065faba7c",
+      "from": "demo1",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:1313623423 1 tcp 1518149375 172.20.10.4 9 typ host tcptype active generation 0 ufrag ZBsX network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "ZBsX"
+      },
+      "createdAt": "2026-05-24T18:57:23.841Z"
+    },
+    {
+      "id": "e72c21a2-19da-4696-bd51-c3d249f01472",
+      "callId": "c048c2ab-1511-44d2-814b-d3e065faba7c",
+      "from": "demo1",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:3710001545 1 tcp 1518283007 2607:fb91:1bc1:b85:8808:8ab2:1509:1083 9 typ host tcptype active generation 0 ufrag ZBsX network-id 2 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "ZBsX"
+      },
+      "createdAt": "2026-05-24T18:57:23.854Z"
+    },
+    {
+      "id": "9af93bea-722f-44c6-a820-b1f0441a34e7",
+      "callId": "c048c2ab-1511-44d2-814b-d3e065faba7c",
+      "from": "demo1",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:4163956600 1 tcp 1518217471 2607:fb91:1bc1:b85:5fee:d6f7:bb0:68f3 9 typ host tcptype active generation 0 ufrag ZBsX network-id 3 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "ZBsX"
+      },
+      "createdAt": "2026-05-24T18:57:23.861Z"
+    },
+    {
+      "id": "9e5b1a06-add9-4056-801c-715ca2264844",
+      "callId": "c048c2ab-1511-44d2-814b-d3e065faba7c",
+      "from": "demo1",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:4028427074 1 udp 1685921535 172.56.176.49 24833 typ srflx raddr 172.20.10.4 rport 53104 generation 0 ufrag ZBsX network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "ZBsX"
+      },
+      "createdAt": "2026-05-24T18:57:24.019Z"
+    },
+    {
+      "id": "f3ecc362-6027-485f-9723-7c0bfdf39126",
+      "callId": "c048c2ab-1511-44d2-814b-d3e065faba7c",
+      "from": "demo2",
+      "type": "answer",
+      "payload": {
+        "sdp": "v=0\r\no=- 6695469230469951375 2 IN IP4 127.0.0.1\r\ns=-\r\nt=0 0\r\na=group:BUNDLE 0\r\na=extmap-allow-mixed\r\na=msid-semantic: WMS c97a5e56-5842-4771-95ff-0e2b24cdf9eb\r\nm=audio 9 UDP/TLS/RTP/SAVPF 111 63 9 0 8 13 110 126\r\nc=IN IP4 0.0.0.0\r\na=rtcp:9 IN IP4 0.0.0.0\r\na=ice-ufrag:JM+o\r\na=ice-pwd:/6C4cpScxrNhxYuisIiU24s8\r\na=ice-options:trickle\r\na=fingerprint:sha-256 F4:7B:AC:47:A3:94:2D:0F:FC:DC:12:A4:11:13:6A:C3:AB:A0:6C:4A:EB:1B:59:E2:C8:B1:A5:C6:CC:E3:A0:84\r\na=setup:active\r\na=mid:0\r\na=extmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na=extmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na=extmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na=extmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na=sendrecv\r\na=msid:c97a5e56-5842-4771-95ff-0e2b24cdf9eb b29d809f-fe30-4700-990f-2401bf54135b\r\na=rtcp-mux\r\na=rtcp-rsize\r\na=rtpmap:111 opus/48000/2\r\na=rtcp-fb:111 transport-cc\r\na=fmtp:111 minptime=10;useinbandfec=1\r\na=rtpmap:63 red/48000/2\r\na=fmtp:63 111/111\r\na=rtpmap:9 G722/8000\r\na=rtpmap:0 PCMU/8000\r\na=rtpmap:8 PCMA/8000\r\na=rtpmap:13 CN/8000\r\na=rtpmap:110 telephone-event/48000\r\na=rtpmap:126 telephone-event/8000\r\na=ssrc:3780385902 cname:BIq9kNr/YUKVtfs0\r\n",
+        "type": "answer"
+      },
+      "createdAt": "2026-05-24T18:57:25.937Z"
+    },
+    {
+      "id": "47267ffa-703c-49e1-911d-3b4dd771ec7a",
+      "callId": "c048c2ab-1511-44d2-814b-d3e065faba7c",
+      "from": "demo2",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:315567452 1 udp 2122129151 172.20.10.4 53574 typ host generation 0 ufrag JM+o network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "JM+o"
+      },
+      "createdAt": "2026-05-24T18:57:25.950Z"
+    },
+    {
+      "id": "62326075-4f98-40eb-8f8b-863013f20f29",
+      "callId": "c048c2ab-1511-44d2-814b-d3e065faba7c",
+      "from": "demo2",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:2174828970 1 udp 2122262783 2607:fb91:1bc1:b85:8808:8ab2:1509:1083 53575 typ host generation 0 ufrag JM+o network-id 2 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "JM+o"
+      },
+      "createdAt": "2026-05-24T18:57:25.959Z"
+    },
+    {
+      "id": "77fca546-6e3a-4a7e-b42a-7227f36af235",
+      "callId": "c048c2ab-1511-44d2-814b-d3e065faba7c",
+      "from": "demo2",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:2763231067 1 udp 2122197247 2607:fb91:1bc1:b85:5fee:d6f7:bb0:68f3 53576 typ host generation 0 ufrag JM+o network-id 3 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "JM+o"
+      },
+      "createdAt": "2026-05-24T18:57:25.966Z"
+    },
+    {
+      "id": "db18182d-3806-40a5-a92d-58f72ee38ea3",
+      "callId": "0a4cd31c-c993-48fa-b8f5-891e7bfc25ee",
+      "from": "demo2",
+      "type": "offer",
+      "payload": {
+        "sdp": "v=0\r\no=- 5341678439457939053 2 IN IP4 127.0.0.1\r\ns=-\r\nt=0 0\r\na=group:BUNDLE 0\r\na=extmap-allow-mixed\r\na=msid-semantic: WMS 581b67a2-ef21-4f9a-957f-d5f128321801\r\nm=audio 9 UDP/TLS/RTP/SAVPF 111 63 9 0 8 13 110 126\r\nc=IN IP4 0.0.0.0\r\na=rtcp:9 IN IP4 0.0.0.0\r\na=ice-ufrag:DbsA\r\na=ice-pwd:yBUNHkTzxZh+8zPbyNj1QkIY\r\na=ice-options:trickle\r\na=fingerprint:sha-256 D4:67:3B:EE:57:64:8D:CC:18:A0:43:4E:20:D3:7A:5E:F3:E0:DC:04:4A:22:77:88:82:F3:0E:4D:8E:09:DE:F3\r\na=setup:actpass\r\na=mid:0\r\na=extmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na=extmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na=extmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na=extmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na=sendrecv\r\na=msid:581b67a2-ef21-4f9a-957f-d5f128321801 531c7db2-dcd9-4cc7-a548-6e424545110f\r\na=rtcp-mux\r\na=rtcp-rsize\r\na=rtpmap:111 opus/48000/2\r\na=rtcp-fb:111 transport-cc\r\na=fmtp:111 minptime=10;useinbandfec=1\r\na=rtpmap:63 red/48000/2\r\na=fmtp:63 111/111\r\na=rtpmap:9 G722/8000\r\na=rtpmap:0 PCMU/8000\r\na=rtpmap:8 PCMA/8000\r\na=rtpmap:13 CN/8000\r\na=rtpmap:110 telephone-event/48000\r\na=rtpmap:126 telephone-event/8000\r\na=ssrc:34376277 cname:Gh8BKiNZgsszvy7R\r\na=ssrc:34376277 msid:581b67a2-ef21-4f9a-957f-d5f128321801 531c7db2-dcd9-4cc7-a548-6e424545110f\r\n",
+        "type": "offer"
+      },
+      "createdAt": "2026-05-24T19:07:48.182Z"
+    },
+    {
+      "id": "e6b9a7ec-c06d-4f6f-9e23-5bfe1daaf006",
+      "callId": "0a4cd31c-c993-48fa-b8f5-891e7bfc25ee",
+      "from": "demo2",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:2321698901 1 udp 2122129151 172.20.10.4 65350 typ host generation 0 ufrag DbsA network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "DbsA"
+      },
+      "createdAt": "2026-05-24T19:07:48.189Z"
+    },
+    {
+      "id": "56dd68ba-dd66-4215-919c-8cb8dfd448ff",
+      "callId": "0a4cd31c-c993-48fa-b8f5-891e7bfc25ee",
+      "from": "demo2",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:3292729806 1 udp 2122262783 2607:fb91:1bc1:b85:8808:8ab2:1509:1083 65351 typ host generation 0 ufrag DbsA network-id 2 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "DbsA"
+      },
+      "createdAt": "2026-05-24T19:07:48.198Z"
+    },
+    {
+      "id": "eec4e593-e55b-4379-a0d3-0a83b0a0d97f",
+      "callId": "0a4cd31c-c993-48fa-b8f5-891e7bfc25ee",
+      "from": "demo2",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:3750498881 1 udp 2122197247 2607:fb91:1bc1:b85:5fee:d6f7:bb0:68f3 65352 typ host generation 0 ufrag DbsA network-id 3 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "DbsA"
+      },
+      "createdAt": "2026-05-24T19:07:48.202Z"
+    },
+    {
+      "id": "71e17702-5080-4d55-9bc9-d9f6c7d4ba30",
+      "callId": "0a4cd31c-c993-48fa-b8f5-891e7bfc25ee",
+      "from": "demo2",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:2625575655 1 udp 1685921535 172.56.176.49 38381 typ srflx raddr 172.20.10.4 rport 65350 generation 0 ufrag DbsA network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "DbsA"
+      },
+      "createdAt": "2026-05-24T19:07:48.289Z"
+    },
+    {
+      "id": "51caf9fc-3aaa-4287-96c2-2360f4aca9a3",
+      "callId": "0a4cd31c-c993-48fa-b8f5-891e7bfc25ee",
+      "from": "demo2",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:4110185816 1 tcp 1518149375 172.20.10.4 9 typ host tcptype active generation 0 ufrag DbsA network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "DbsA"
+      },
+      "createdAt": "2026-05-24T19:07:48.315Z"
+    },
+    {
+      "id": "bc4a639b-1d1a-4c15-a2a1-f4ba6bed7f18",
+      "callId": "0a4cd31c-c993-48fa-b8f5-891e7bfc25ee",
+      "from": "demo2",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:3135059139 1 tcp 1518283007 2607:fb91:1bc1:b85:8808:8ab2:1509:1083 9 typ host tcptype active generation 0 ufrag DbsA network-id 2 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "DbsA"
+      },
+      "createdAt": "2026-05-24T19:07:48.320Z"
+    },
+    {
+      "id": "6703c793-6ba1-4d35-b969-b6764f8857d0",
+      "callId": "0a4cd31c-c993-48fa-b8f5-891e7bfc25ee",
+      "from": "demo2",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:2702325580 1 tcp 1518217471 2607:fb91:1bc1:b85:5fee:d6f7:bb0:68f3 9 typ host tcptype active generation 0 ufrag DbsA network-id 3 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "DbsA"
+      },
+      "createdAt": "2026-05-24T19:07:48.326Z"
+    },
+    {
+      "id": "ca7b7db5-9da5-4d48-9bc3-9493401eec67",
+      "callId": "0a4cd31c-c993-48fa-b8f5-891e7bfc25ee",
+      "from": "demo1",
+      "type": "answer",
+      "payload": {
+        "sdp": "v=0\r\no=- 3393476890428847425 2 IN IP4 127.0.0.1\r\ns=-\r\nt=0 0\r\na=group:BUNDLE 0\r\na=extmap-allow-mixed\r\na=msid-semantic: WMS 08d80664-29ec-4d1d-a553-d010a54a5627\r\nm=audio 9 UDP/TLS/RTP/SAVPF 111 63 9 0 8 13 110 126\r\nc=IN IP4 0.0.0.0\r\na=rtcp:9 IN IP4 0.0.0.0\r\na=ice-ufrag:Yt9u\r\na=ice-pwd:zWtQAbeb1yhI8v6xz/C7PYMr\r\na=ice-options:trickle\r\na=fingerprint:sha-256 8C:ED:CF:2F:53:7D:43:E0:72:E2:5B:59:72:59:CF:76:2F:B7:64:9E:9C:CB:0E:7D:9B:B6:30:04:3F:7F:D9:65\r\na=setup:active\r\na=mid:0\r\na=extmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na=extmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na=extmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na=extmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na=sendrecv\r\na=msid:08d80664-29ec-4d1d-a553-d010a54a5627 b4d7d55e-495f-4164-92ac-d31570428c8d\r\na=rtcp-mux\r\na=rtcp-rsize\r\na=rtpmap:111 opus/48000/2\r\na=rtcp-fb:111 transport-cc\r\na=fmtp:111 minptime=10;useinbandfec=1\r\na=rtpmap:63 red/48000/2\r\na=fmtp:63 111/111\r\na=rtpmap:9 G722/8000\r\na=rtpmap:0 PCMU/8000\r\na=rtpmap:8 PCMA/8000\r\na=rtpmap:13 CN/8000\r\na=rtpmap:110 telephone-event/48000\r\na=rtpmap:126 telephone-event/8000\r\na=ssrc:2972923434 cname:29UA22g9PEY0cm2e\r\n",
+        "type": "answer"
+      },
+      "createdAt": "2026-05-24T19:07:50.962Z"
+    },
+    {
+      "id": "b55eb582-49e7-44c0-b9f4-a2f4e773261b",
+      "callId": "0a4cd31c-c993-48fa-b8f5-891e7bfc25ee",
+      "from": "demo1",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:1365352847 1 udp 2122129151 172.20.10.4 65437 typ host generation 0 ufrag Yt9u network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "Yt9u"
+      },
+      "createdAt": "2026-05-24T19:07:50.980Z"
+    },
+    {
+      "id": "1a7f6b00-5644-4b58-89c6-f931187b5bdc",
+      "callId": "0a4cd31c-c993-48fa-b8f5-891e7bfc25ee",
+      "from": "demo1",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:921881090 1 udp 2122262783 2607:fb91:1bc1:b85:8808:8ab2:1509:1083 65438 typ host generation 0 ufrag Yt9u network-id 2 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "Yt9u"
+      },
+      "createdAt": "2026-05-24T19:07:50.995Z"
+    },
+    {
+      "id": "df90fc4c-9c74-4015-be3a-d49094364bea",
+      "callId": "0a4cd31c-c993-48fa-b8f5-891e7bfc25ee",
+      "from": "demo1",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:1273928624 1 udp 2122197247 2607:fb91:1bc1:b85:5fee:d6f7:bb0:68f3 65439 typ host generation 0 ufrag Yt9u network-id 3 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "Yt9u"
+      },
+      "createdAt": "2026-05-24T19:07:51.017Z"
+    },
+    {
+      "id": "09e6bbf8-f3ef-471c-be68-ba1b1cfaefe7",
+      "callId": "2966e620-1de2-41b0-a0a7-6bfcc18a9b0a",
+      "from": "demo1",
+      "type": "offer",
+      "payload": {
+        "sdp": "v=0\r\no=- 3393476890428847425 3 IN IP4 127.0.0.1\r\ns=-\r\nt=0 0\r\na=group:BUNDLE 0\r\na=extmap-allow-mixed\r\na=msid-semantic: WMS 08d80664-29ec-4d1d-a553-d010a54a5627\r\nm=audio 65437 UDP/TLS/RTP/SAVPF 111 63 9 0 8 13 110 126\r\nc=IN IP4 172.20.10.4\r\na=rtcp:9 IN IP4 0.0.0.0\r\na=candidate:1365352847 1 udp 2122129151 172.20.10.4 65437 typ host generation 0 network-id 1 network-cost 10\r\na=candidate:921881090 1 udp 2122262783 2607:fb91:1bc1:b85:8808:8ab2:1509:1083 65438 typ host generation 0 network-id 2 network-cost 10\r\na=candidate:1273928624 1 udp 2122197247 2607:fb91:1bc1:b85:5fee:d6f7:bb0:68f3 65439 typ host generation 0 network-id 3 network-cost 10\r\na=ice-ufrag:Yt9u\r\na=ice-pwd:zWtQAbeb1yhI8v6xz/C7PYMr\r\na=ice-options:trickle\r\na=fingerprint:sha-256 8C:ED:CF:2F:53:7D:43:E0:72:E2:5B:59:72:59:CF:76:2F:B7:64:9E:9C:CB:0E:7D:9B:B6:30:04:3F:7F:D9:65\r\na=setup:actpass\r\na=mid:0\r\na=extmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na=extmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na=extmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na=extmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na=sendrecv\r\na=msid:08d80664-29ec-4d1d-a553-d010a54a5627 b4d7d55e-495f-4164-92ac-d31570428c8d\r\na=rtcp-mux\r\na=rtcp-rsize\r\na=rtpmap:111 opus/48000/2\r\na=rtcp-fb:111 transport-cc\r\na=fmtp:111 minptime=10;useinbandfec=1\r\na=rtpmap:63 red/48000/2\r\na=fmtp:63 111/111\r\na=rtpmap:9 G722/8000\r\na=rtpmap:0 PCMU/8000\r\na=rtpmap:8 PCMA/8000\r\na=rtpmap:13 CN/8000\r\na=rtpmap:110 telephone-event/48000\r\na=rtpmap:126 telephone-event/8000\r\na=ssrc:2972923434 cname:29UA22g9PEY0cm2e\r\na=ssrc:2972923434 msid:08d80664-29ec-4d1d-a553-d010a54a5627 b4d7d55e-495f-4164-92ac-d31570428c8d\r\n",
+        "type": "offer"
+      },
+      "createdAt": "2026-05-24T19:08:16.952Z"
+    },
+    {
+      "id": "615ddbac-a0a2-4ecc-8605-8ae250e388ab",
+      "callId": "2966e620-1de2-41b0-a0a7-6bfcc18a9b0a",
+      "from": "demo2",
+      "type": "answer",
+      "payload": {
+        "sdp": "v=0\r\no=- 8452756103020271863 2 IN IP4 127.0.0.1\r\ns=-\r\nt=0 0\r\na=group:BUNDLE 0\r\na=extmap-allow-mixed\r\na=msid-semantic: WMS e8321e9f-53e3-408d-b058-f66c512d6172\r\nm=audio 9 UDP/TLS/RTP/SAVPF 111 63 9 0 8 13 110 126\r\nc=IN IP4 0.0.0.0\r\na=rtcp:9 IN IP4 0.0.0.0\r\na=ice-ufrag:/b9W\r\na=ice-pwd:NnyX94t31AnaP9DGeyp3pSy+\r\na=ice-options:trickle\r\na=fingerprint:sha-256 BD:1C:90:E0:F5:3F:7C:EC:8C:CE:CE:C9:4E:E3:C2:E4:B5:23:76:78:E8:93:11:CA:FD:D0:80:62:88:39:1B:2C\r\na=setup:active\r\na=mid:0\r\na=extmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na=extmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na=extmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na=extmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na=sendrecv\r\na=msid:e8321e9f-53e3-408d-b058-f66c512d6172 c44e61b8-9f38-4eda-86ed-edd98fcb9a90\r\na=rtcp-mux\r\na=rtcp-rsize\r\na=rtpmap:111 opus/48000/2\r\na=rtcp-fb:111 transport-cc\r\na=fmtp:111 minptime=10;useinbandfec=1\r\na=rtpmap:63 red/48000/2\r\na=fmtp:63 111/111\r\na=rtpmap:9 G722/8000\r\na=rtpmap:0 PCMU/8000\r\na=rtpmap:8 PCMA/8000\r\na=rtpmap:13 CN/8000\r\na=rtpmap:110 telephone-event/48000\r\na=rtpmap:126 telephone-event/8000\r\na=ssrc:966318865 cname:YWDYcd7bo6tmEQFH\r\n",
+        "type": "answer"
+      },
+      "createdAt": "2026-05-24T19:08:19.290Z"
+    },
+    {
+      "id": "56834105-f143-4a65-b332-bc35e9e68c16",
+      "callId": "2966e620-1de2-41b0-a0a7-6bfcc18a9b0a",
+      "from": "demo2",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:297451314 1 udp 2122129151 172.20.10.4 60316 typ host generation 0 ufrag /b9W network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "/b9W"
+      },
+      "createdAt": "2026-05-24T19:08:19.304Z"
+    },
+    {
+      "id": "b14b0e1c-b21f-4056-9a4f-3d637baa3284",
+      "callId": "2966e620-1de2-41b0-a0a7-6bfcc18a9b0a",
+      "from": "demo2",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:1982452927 1 udp 2122262783 2607:fb91:1bc1:b85:8808:8ab2:1509:1083 60317 typ host generation 0 ufrag /b9W network-id 2 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "/b9W"
+      },
+      "createdAt": "2026-05-24T19:08:19.320Z"
+    },
+    {
+      "id": "20e5866d-2a62-4abb-9004-4d1c1a4c53fa",
+      "callId": "2966e620-1de2-41b0-a0a7-6bfcc18a9b0a",
+      "from": "demo2",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:188056845 1 udp 2122197247 2607:fb91:1bc1:b85:5fee:d6f7:bb0:68f3 60318 typ host generation 0 ufrag /b9W network-id 3 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "/b9W"
+      },
+      "createdAt": "2026-05-24T19:08:19.329Z"
+    },
+    {
+      "id": "4b6d80b3-61ad-449b-9d6a-facb174c4a0e",
+      "callId": "2966e620-1de2-41b0-a0a7-6bfcc18a9b0a",
+      "from": "demo2",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:1869962666 1 tcp 1518149375 172.20.10.4 9 typ host tcptype active generation 0 ufrag /b9W network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "/b9W"
+      },
+      "createdAt": "2026-05-24T19:08:19.417Z"
+    },
+    {
+      "id": "8f20d96f-55d3-449f-ae92-7532f08c0abf",
+      "callId": "2966e620-1de2-41b0-a0a7-6bfcc18a9b0a",
+      "from": "demo2",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:149304871 1 tcp 1518283007 2607:fb91:1bc1:b85:8808:8ab2:1509:1083 9 typ host tcptype active generation 0 ufrag /b9W network-id 2 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "/b9W"
+      },
+      "createdAt": "2026-05-24T19:08:19.421Z"
+    },
+    {
+      "id": "272700b7-e975-43b0-bea6-39505724b225",
+      "callId": "2966e620-1de2-41b0-a0a7-6bfcc18a9b0a",
+      "from": "demo2",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:1979344789 1 tcp 1518217471 2607:fb91:1bc1:b85:5fee:d6f7:bb0:68f3 9 typ host tcptype active generation 0 ufrag /b9W network-id 3 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "/b9W"
+      },
+      "createdAt": "2026-05-24T19:08:19.427Z"
+    }
+  ]
+}

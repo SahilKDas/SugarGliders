@@ -1,0 +1,31 @@
+{
+  "name": "sugar-gliders-auth",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Desktop-first private Minecrafter chat app.",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "server": "node server/auth-server.cjs",
+    "dev": "concurrently -k \"npm run server\" \"vite --host 127.0.0.1\" \"wait-on tcp:4100 tcp:5173 && cross-env VITE_DEV_SERVER_URL=http://127.0.0.1:5173 electron .\"",
+    "dev:demo": "node scripts/dev-demo.cjs",
+    "build": "tsc --noEmit && vite build",
+    "start": "npm run build && concurrently -k \"npm run server\" \"wait-on tcp:4100 && electron .\"",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "cross-env": "^7.0.3",
+    "electron": "^41.4.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "wait-on": "^8.0.1"
+  }
+}
